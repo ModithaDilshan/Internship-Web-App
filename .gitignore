@@ -1,0 +1,16 @@
+# .NET Core
+bin/
+obj/
+*.user
+*.suo
+appsettings.Development.json
+
+# Node/React
+node_modules/
+dist/
+.env.local
+
+# IDEs
+.vscode/
+.vs/
+.idea/
